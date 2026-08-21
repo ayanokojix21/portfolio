@@ -30,11 +30,11 @@ export function About() {
               <div className="relative overflow-hidden rounded-2xl border border-border/50 neon-glow bg-gradient-to-b from-primary/20 via-background to-background flex items-end justify-center">
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,var(--color-primary)_0,transparent_70%)] opacity-20" />
                 <Image
-                  src="/images/profile-pic-nishchal.png"
-                  alt="Nishchal Chandel"
+                  src="/images/ayanokoji.jpg"
+                  alt="Ayanokoji"
                   width={600}
                   height={600}
-                  className="relative z-10 w-full aspect-square object-cover scale-110 translate-y-8 [mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)] -webkit-[mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
+                  className="relative z-10 w-full aspect-square object-cover object-top rounded-2xl [mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)] -webkit-[mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)]"
                   priority
                 />
               </div>
@@ -53,7 +53,7 @@ export function About() {
                   <pre className="font-mono text-xs leading-relaxed text-muted-foreground">
                     <code>
                       {`$ whoami
-> nishchal_chandel
+> ayanokojix21
 
 $ cat skills.txt
 > python, langchain, pytorch,

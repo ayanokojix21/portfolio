@@ -19,10 +19,10 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 z-50 w-full border-b border-border/50 bg-background/80 backdrop-blur-xl">
+    <header className="fixed top-0 z-50 w-full border-b border-white/[0.06] bg-[#030712]/75 backdrop-blur-xl">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
-        <a href="#" className="font-mono text-sm font-bold tracking-wider">
-          <span className="gradient-text">ayanokoji</span>
+        <a href="#" className="font-mono text-sm font-bold tracking-wider text-sky-400 hover:text-sky-300 transition-colors">
+          ayanokoji
         </a>
 
         {/* Desktop */}
@@ -31,7 +31,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="rounded-full px-3.5 py-1.5 text-xs sm:text-sm text-gray-400 transition-all hover:text-white hover:bg-white/[0.05]"
             >
               {link.label}
             </a>

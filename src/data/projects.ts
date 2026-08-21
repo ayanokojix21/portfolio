@@ -15,7 +15,7 @@ export const projects: Project[] = [
     description:
       "Multi-agent tutoring system built on Gemma 4 with Socratic pedagogy, adversarial RAG, and self-improving DPO fine-tuning. Built for the Kaggle Gemma 4 Good Hackathon.",
     tech: ["Python", "LangGraph", "Gemma 4", "Next.js", "MongoDB"],
-    gradient: "from-cyan-500/20 to-blue-600/20",
+    gradient: "from-blue-500/20 to-indigo-600/20",
     icon: "Brain",
     github: "https://github.com/ayanokojix21/EduVerse",
     live: "https://edu-verse-pink.vercel.app",
@@ -33,11 +33,12 @@ export const projects: Project[] = [
   {
     title: "langchain-google-classroom",
     description:
-      "An open-source data loader published on PyPI. It allows you to easily ingest Google Classroom materials, including Drive attachments, into LangChain.",
+      "An open-source document loader now part of official LangChain. Ingests Google Classroom materials, including Drive attachments, into LangChain pipelines. Published on PyPI and featured in LangChain's integration docs.",
     tech: ["Python", "LangChain", "Google APIs", "PyPI", "GitHub Actions"],
     gradient: "from-green-500/20 to-emerald-600/20",
     icon: "BookOpen",
     github: "https://github.com/ayanokojix21/langchain-google-classroom",
+    live: "https://docs.langchain.com/oss/python/integrations/document_loaders/google_classroom",
     extra: {
       label: "PyPI",
       url: "https://pypi.org/project/langchain-google-classroom/",

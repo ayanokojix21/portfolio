@@ -8,6 +8,14 @@ export interface Achievement {
 
 export const achievements: Achievement[] = [
   {
+    title: "Official LangChain Integration",
+    subtitle: "langchain-google-classroom — Featured in LangChain Docs",
+    period: "Aug 2026",
+    description:
+      "Built an open-source Google Classroom document loader that became an official LangChain integration, featured in their documentation alongside first-party loaders.",
+    tags: ["Open Source", "LangChain", "PyPI"],
+  },
+  {
     title: "Hack4Good by Notion",
     subtitle: "1st Place — State-Level Hackathon",
     period: "2026",
@@ -32,11 +40,11 @@ export const achievements: Achievement[] = [
     tags: ["Competitive Programming", "DSA"],
   },
   {
-    title: "AXIOS ML Wing",
-    subtitle: "Machine Learning Wing Member @ IIIT Lucknow",
-    period: "2025 — Present",
+    title: "AXIOS ML Wing Coordinator",
+    subtitle: "ML Wing Coordinator @ IIIT Lucknow",
+    period: "Aug 2026 — Present",
     description:
-      "Part of the core ML team for our college's technical society. I help organize events and teach machine learning basics to juniors.",
-    tags: ["Teaching", "Machine Learning"],
+      "Leading the ML wing for our college's technical society. Organize events, mentor juniors in machine learning, and coordinate wing activities.",
+    tags: ["Leadership", "Machine Learning", "Teaching"],
   },
 ];
